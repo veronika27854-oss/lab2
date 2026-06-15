@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">TechStore</div>
+        <ul class="menu">
+            <li><a href="#">Головна</a></li>
+            <li><a href="#">Каталог</a></li>
+            <li><a href="#">Новини</a></li>
+            <li><a href="#">Контакти</a></li>
+        </ul>
+        <input type="text" placeholder="Пошук..." id="search">
+        <button id="loginBtn">Увійти</button>
+        <button id="registerBtn">Реєстрація</button>
+        <button id="cartBtn">🛒</button>
+    </nav>
+</header>
+
+<div id="cart">
+    <h3>Кошик</h3>
+    <div id="cartItems">Кошик порожній</div>
+</div>
+
+<section class="hero">
+    <h2>Гарячі позиції</h2>
+    <div id="carousel"></div>
+</section>
+
+<section class="news-section">
+    <h2>Новини</h2>
+    <div id="newsContainer"></div>
+</section>
+
+<section class="catalog">
+    <h2>Каталог товарів</h2>
+    <div class="filters">
+        <button class="filter-btn" data-category="Усі">Усі</button>
+        <button class="filter-btn" data-category="Смартфони">Смартфони</button>
+        <button class="filter-btn" data-category="Ноутбуки">Ноутбуки</button>
+        <button class="filter-btn" data-category="Навушники">Навушники</button>
+    </div>
+
+    <div class="sort-panel">
+        <select id="sortSelect">
+            <option value="default">Без сортування</option>
+            <option value="name">За назвою</option>
+            <option value="cheap">Ціна ↑</option>
+            <option value="expensive">Ціна ↓</option>
+        </select>
+    </div>
+
+    <div class="price-filter">
+        <input type="number" id="minPrice" placeholder="Мін. ціна">
+        <input type="number" id="maxPrice" placeholder="Макс. ціна">
+        <button id="priceBtn">Застосувати</button>
+    </div>
+
+    <div id="productsContainer"></div>
+</section>
+
+<section class="gallery-section">
+    <h2>Галерея техніки</h2>
+    <div id="galleryContainer"></div>
+</section>
+
+<div id="subscribePopup">
+    <h3>Підписка на новини</h3>
+    <p>Бажаєте отримувати повідомлення про нові акції?</p>
+    <button id="acceptSubscribe">Так</button>
+    <button id="declineSubscribe">Ні</button>
+</div>
+
+<div id="adModal">
+    <div class="adContent">
+        <h2>🔥 Акція дня</h2>
+        <p>Знижка 30% на навушники</p>
+        <p id="timer">Закрити можна через 5</p>
+        <button id="closeAd" disabled>Закрити</button>
+    </div>
+</div>
+
+<button id="topBtn">↑</button>
+
+<div id="loginModal" class="modal">
+    <div class="modal-content">
+        <h2>Вхід</h2>
+        <input type="text" placeholder="Логін">
+        <input type="password" placeholder="Пароль">
+        <button id="loginSubmitBtn">Увійти</button>
+        <button id="closeLogin">Закрити</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
